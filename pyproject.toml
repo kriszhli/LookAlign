@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lookalign"
+version = "0.5.0"
+description = "Color and illumination transfer for registered image pairs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "opencv-python-headless>=4.9", "Pillow>=10.2"]
+
+[project.scripts]
+lookalign = "lookalign.__main__:main"
+
+[tool.setuptools]
+packages = ["lookalign"]
+
+[tool.setuptools.package-data]
+lookalign = ["reject.npz", "confidence.npz", "illumination.npz"]

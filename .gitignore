@@ -18,3 +18,12 @@ __pycache__/
 venv/
 ReferenceArticles/
 ckpts/dinov3_vitl16_pretrain_lvd1689m.pth
+
+# Local experiments and evaluation data
+/research/
+/Experiments/
+
+# Python package builds
+/build/
+/dist/
+*.egg-info/
